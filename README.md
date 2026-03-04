@@ -23,7 +23,7 @@ Run the analyzer with: python analyzer.py sample.log
 Every log entry includes a timestamp. The tool uses those timestamps to sort the events in chronological order.
 
 2. **Failed Login Detection** -
-The script counts failed login attempts per IP and flags any IP that exceeds the threshold we set. (In my tool, the threshold is the number of failed login attempts an IP address is allowed before the analyzer considers it suspicious. I set this threshold to 3 in my script so if an IP fails to log in 3 or more times, it gets flagged as a potential brute‑force attempt0
+The script counts failed login attempts per IP and flags any IP that exceeds the threshold that have been set. (In my tool, the threshold is the number of failed login attempts an IP address is allowed before the analyzer considers it suspicious. I set this threshold to 3 in my script so if an IP fails to log in 3 or more times, it gets flagged as a potential brute‑force attempt)
 
 3. **Sensitive File Access** -
 Any event containing "FILE ACCESSED" is highlighted for review. This is important because in cybersecurity, when sensitive files are accessed unexpectedly it can be a sign that someone is trying to gather information about the system or someone is performing actions that they shouldn't . 
@@ -39,6 +39,7 @@ At the end of each run, the tool prints:
 - The total failed login attempts
 - The number of unique suspicious IPs
 - A list of flagged IP Addresses
+
 
 
 
