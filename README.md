@@ -7,7 +7,7 @@ This is a beginner-friendly cybersecurity project that analyzes log files for su
 - It detects failed login attempts per IP Address and counts them 
 - It flags suspicious IP Addresses
 - It detects sensitive file access 
-- I color-codes alerts for easy visibility
+- It color-codes alerts for easy visibility
 - It creates a summary dashboard at the end of each run
 
 ## Example Output
@@ -39,6 +39,7 @@ At the end of each run, the tool prints:
 - The total failed login attempts
 - The number of unique suspicious IPs
 - A list of flagged IP Addresses
+
 
 
 
